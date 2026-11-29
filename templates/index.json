@@ -25,6 +25,7 @@
       "blocks": {
         "image_DjHHbq": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/revolveled_Thanksgiving-PC.jpg",
             "mobile_image": "shopify://shop_images/revolveled_Thanksgiving-MB.jpg",
