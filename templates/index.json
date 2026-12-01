@@ -25,10 +25,9 @@
       "blocks": {
         "image_DjHHbq": {
           "type": "image",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/revolveled_Thanksgiving-PC.jpg",
-            "mobile_image": "shopify://shop_images/revolveled_Thanksgiving-MB.jpg",
+            "image": "shopify://shop_images/AtriaLED-12percent-Discount-PC_web.jpg",
+            "mobile_image": "shopify://shop_images/AtriaLED-12percent-Discount-MB_web.jpg",
             "show_overlay": false,
             "overlay_opacity": 30,
             "text_color": "#ffffff",
@@ -37,8 +36,8 @@
             "content_position": "bottom_right",
             "button_background": "#c8ee07",
             "button_text_color": "#000000",
-            "button_text": "",
-            "link": "",
+            "button_text": "SHOP NOW",
+            "link": "shopify://pages/promotions",
             "button_hide_pc": false
           }
         },
