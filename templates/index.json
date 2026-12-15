@@ -25,6 +25,7 @@
       "blocks": {
         "image_DjHHbq": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/AtriaLED-12percent-Discount-PC_web.jpg",
             "mobile_image": "shopify://shop_images/AtriaLED-12percent-Discount-MB_web.jpg",
