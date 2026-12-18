@@ -25,7 +25,6 @@
       "blocks": {
         "image_DjHHbq": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Year-End_Lighting_Rewards-pc.jpg",
             "mobile_image": "shopify://shop_images/Year-End-Lighting-Rewards-mb.jpg",
