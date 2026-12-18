@@ -26,8 +26,8 @@
         "image_DjHHbq": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Year-End_Lighting_Rewards-pc.jpg",
-            "mobile_image": "shopify://shop_images/Year-End-Lighting-Rewards-mb.jpg",
+            "image": "shopify://shop_images/Year-End-Lighting-Rewards-pc_b.jpg",
+            "mobile_image": "shopify://shop_images/Year-End-Lighting-Rewards-mb_b.jpg",
             "show_overlay": false,
             "overlay_opacity": 30,
             "text_color": "#ffffff",
